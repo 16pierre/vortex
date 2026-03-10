@@ -97,19 +97,19 @@ cudarc = { version = "0.18.0", features = [
     "nvrtc",
 ], default-features = false }
 dashmap = "6.1.0"
-datafusion = { version = "50", default-features = false }
-datafusion-catalog = { version = "50" }
-datafusion-common = { version = "50" }
-datafusion-common-runtime = { version = "50" }
-datafusion-datasource = { version = "50", default-features = false }
-datafusion-execution = { version = "50" }
-datafusion-expr = { version = "50" }
-datafusion-functions = { version = "50" }
-datafusion-physical-expr = { version = "50" }
-datafusion-physical-expr-adapter = { version = "50" }
-datafusion-physical-expr-common = { version = "50" }
-datafusion-physical-plan = { version = "50" }
-datafusion-pruning = { version = "50" }
+datafusion = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5", default-features = false }
+datafusion-catalog = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-common = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-common-runtime = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-datasource = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5", default-features = false }
+datafusion-execution = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-expr = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-functions = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-physical-expr = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-physical-expr-adapter = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-physical-expr-common = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-physical-plan = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
+datafusion-pruning = { git = "https://github.com/apache/datafusion.git", rev = "23d4ef5ad94f0bfbc248f65433482925935c1ef5" }
 dirs = "6.0.0"
 divan = { package = "codspeed-divan-compat", version = "4.0.4" }
 dyn-hash = "1.0.0"
